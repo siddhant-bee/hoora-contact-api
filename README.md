@@ -4,5 +4,6 @@ HOORA_TOKEN=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGYyNGY4YmQyYmQ3ODU
 // token needs to change everytime
 
 // use full URLS->
-1->
-2-> 
+1-> http://localhost:3000/api/bookings
+2-> http://localhost:3000/api/revenue?startDate=2025-12-22T00:00:00.000Z&endDate=2026-01-06T23:59:59.999Z&city=Gandhinagar
+
